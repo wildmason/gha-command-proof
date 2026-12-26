@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.0.0 - Unreleased
+## 2.0.0 - 2026-12-25
 
 - **Breaking:** Replaced the unmaintained `chrono` dependency (`RUSTSEC-2026-0543`) with `jiff`. `Receipt::checked_at` now has type `jiff::Timestamp` instead of `chrono::DateTime<chrono::Utc>`.
 - **Breaking:** Markdown receipt output renders `Checked at` in RFC 3339 UTC (`...Z`) instead of `chrono`'s `... UTC` display format.
