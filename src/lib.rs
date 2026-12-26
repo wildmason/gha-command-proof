@@ -12,7 +12,7 @@ mod render;
 
 use std::collections::BTreeMap;
 
-use chrono::Utc;
+use jiff::Timestamp;
 
 pub use command::{
     CommandRecord, CommandSyntax, LogAnalysis, ParsedCommand, analyze_command_stream, escape_data,
@@ -151,7 +151,7 @@ fn receipt_from_parts(
             name: "gha-command-proof",
             version: env!("CARGO_PKG_VERSION"),
         },
-        checked_at: Utc::now(),
+        checked_at: Timestamp::now(),
         mode: mode.into(),
         summary,
         checks,
